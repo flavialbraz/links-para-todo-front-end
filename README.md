@@ -1,3 +1,5 @@
+
+
 <div align="center">
 
 # 🖥️ Links para todo front-end 
@@ -43,7 +45,6 @@ Este repositório reúne uma coleção de links para desenvolvedores front-end, 
 - [CSS Diner](https://flukeout.github.io)
 - [Flexbox Froggy](https://flexboxfroggy.com)
 - [Grid Garden](https://cssgridgarden.com)
-- [JavaScript30](https://javascript30.com)
 
 
 ## 🔮 Sites para treinar lógica de programação 
@@ -183,7 +184,6 @@ Este repositório reúne uma coleção de links para desenvolvedores front-end, 
 
 
 
-
 # 🎨 Úteis - Materiais para Design
 Banco de imagens para utilizar em seus projetos, ícones, paleta de cores e outros elementos de design. 
 
@@ -306,7 +306,6 @@ Banco de imagens para utilizar em seus projetos, ícones, paleta de cores e outr
 
 
 
-
  # 👩‍💻
  <table align="center">
   <tr>
@@ -326,11 +325,3 @@ Banco de imagens para utilizar em seus projetos, ícones, paleta de cores e outr
     </td>
   </tr>
 </table>
-
-
- 
-
- 
-
- 
- 
